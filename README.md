@@ -16,9 +16,9 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-<img align="right" alt="Coding" width="360" src="https://camo.githubusercontent.com/88adc7c88c9d3dba7479020846ed35d13410e3707c7f149e1c6140cc6beaef9a/68747470733a2f2f70687973696373677572756b756c2e66696c65732e776f726470726573732e636f6d2f323031392f30322f6368617261637465722d312e676966" />
+<img align="right" alt="Coding" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" />
 
 - 🎓 Studying Software Engineering at **The University of Azad Jammu and Kashmir, Muzaffarabad**
 - 💻 Programming in **C++**
@@ -29,7 +29,7 @@
 
 ---
 
-## 🚀 Languages and Tools
+##  Languages and Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,html,css,js,php,bootstrap" alt="C++, HTML, CSS, JavaScript, PHP, Bootstrap" />
@@ -63,7 +63,7 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-ID">
+  <a href="https://linkedin.com/in/jawahir-ali-b29139351">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:jawahirmehboob975@gmail.com">
@@ -83,17 +83,17 @@
 
 ---
 
-## ✍️ Quote of the Day
+##  Quote of the Day
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote of the Day" />
 </p>
 
-<h3 align="center"><i>💡 "Better understanding leads to better programming."</i></h3>
+<h3 align="center"><i> "Better understanding leads to better programming."</i></h3>
 
 ---
 
-## 🐍 My Contribution Snake
+##  My Contribution
 
 <p align="center">
   <picture>
